@@ -1,8 +1,8 @@
-# Genera los PDF a partir de los HTML.
-# Uso: make        -> genera los dos PDF en dist/
-#      make es     -> solo la versión española
-#      make en     -> solo la versión inglesa
-# Si tu Chrome se llama distinto: make CHROME=chromium
+# Generates the PDFs from the HTML files.
+# Usage: make        -> generates both PDFs in dist/
+#        make es     -> Spanish version only
+#        make en     -> English version only
+# If your Chrome has a different name: make CHROME=chromium
 
 CHROME ?= google-chrome
 FLAGS  = --headless --disable-gpu --no-pdf-header-footer

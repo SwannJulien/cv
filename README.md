@@ -1,32 +1,32 @@
 # CV Swann Julien
 
-CV en HTML/CSS, en español e inglés, exportable a PDF A4.
+CV in HTML/CSS, in Spanish and English, exportable to A4 PDF.
 
-## Estructura
+## Structure
 
-- `cv_es.html`: versión española (con foto)
-- `cv_en.html`: versión inglesa (sin foto)
-- `styles.css`: hoja de estilos común a las dos versiones
-- `foto.jpg`: foto de la versión española
-- `dist/`: PDF generados (no se versionan)
+- `cv_es.html`: Spanish version (with photo)
+- `cv_en.html`: English version (without photo)
+- `styles.css`: stylesheet shared by both versions
+- `foto.jpg`: photo for the Spanish version
+- `dist/`: generated PDFs (not under version control)
 
-## Editar
+## Editing
 
-Abre el HTML en Chrome, edita el texto y recarga la página.
+Open the HTML file in Chrome, edit the text and reload the page.
 
-Los colores, la fuente y los espacios están en las variables al principio de `styles.css`.
-Cada puesto es un bloque `<div class="entry">`, que puedes copiar y pegar.
+Colors, font and spacing are set in the variables at the top of `styles.css`.
+Each position is a `<div class="entry">` block, which you can copy and paste.
 
-## Ver los saltos de página
+## Checking page breaks
 
-En Chrome, pulsa `Ctrl+P`. La vista previa muestra las páginas A4 exactamente como saldrán en el PDF.
+In Chrome, press `Ctrl+P`. The preview shows the A4 pages exactly as they will appear in the PDF.
 
-## Generar los PDF
+## Generating the PDFs
 
 ```bash
-make            # genera los dos PDF en dist/
-make es         # solo la versión española
-make CHROME=chromium   # si tu navegador es Chromium
+make            # generates both PDFs in dist/
+make es         # Spanish version only
+make CHROME=chromium   # if your browser is Chromium
 ```
 
-Sin `make`: `Ctrl+P` en Chrome, destino «Guardar como PDF», desmarca «Encabezados y pies de página» y marca «Gráficos de fondo».
+Without `make`: press `Ctrl+P` in Chrome, set the destination to "Save as PDF", uncheck "Headers and footers" and check "Background graphics".
